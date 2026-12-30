@@ -1,0 +1,19 @@
+Name: One line
+Description: Put the selected code on as few lines as possible, keeping comments. Lines stay under 4096 characters.
+Binding: addin_oneline
+Interactive: false
+
+Name: One line, drop comments
+Description: Put the selected code on as few lines as possible, dropping comments. Lines stay under 4096 characters.
+Binding: addin_oneline_drop_comments
+Interactive: false
+
+Name: Wrap to console width
+Description: Wrap the selected code to the console width.
+Binding: addin_wrap
+Interactive: false
+
+Name: Ystyle
+Description: Restyle the selected code in Ying's style.
+Binding: addin_ystyle
+Interactive: false

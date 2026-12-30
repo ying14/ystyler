@@ -1,0 +1,25 @@
+Package: ystyler
+Title: Compact, Wrap and Restyle R Code
+Version: 0.0.0.9000
+Authors@R:
+    person("Ying", "Taur", email = "taury@mskcc.org", role = c("aut", "cre"),
+           comment = c(ORCID = "0000-0002-6601-8284"))
+Description: Reformats R code from its parse data. oneline_text() puts code on as few lines as
+    possible, joining statements with semicolons and keeping each line short enough for RStudio
+    to run with Ctrl+Enter. wrap_text() wraps code to a width, and gives the same result whatever
+    width the code was wrapped to before. RStudio addins apply both to the selected code.
+License: GPL-2
+URL: https://github.com/ying14/ystyler
+BugReports: https://github.com/ying14/ystyler/issues
+Encoding: UTF-8
+Roxygen: list(markdown = TRUE)
+Imports:
+    cli,
+    purrr,
+    rstudioapi,
+    stringr
+Suggests:
+    testthat (>= 3.0.0)
+Config/testthat/edition: 3
+Config/roxygen2/version: 8.0.0
+RoxygenNote: 7.2.3
